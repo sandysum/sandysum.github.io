@@ -6,7 +6,7 @@ title: Research
 
 [**Parameter recovery with remotely sensed variables**](https://www.nber.org/papers/w30861)
 
-<font size="2">Jonathan Proctor^R^*,* Tamma Carleton^R^, and Sandy Sum^R^, conditionally accepted at *Journal of the Association of Environmental and Resource Economists*, author order randomized (March 2026)</font>
+<font size="2">Jonathan Proctor^R^*,* Tamma Carleton^R^, and Sandy Sum^R^, conditionally accepted at *Journal of the Association of Environmental and Resource Economists*, author order randomized (2026)</font>
 
 [**Impact of Droughts on Served Drinking Water Disparities in California, 2007-2020**](https://ajph.aphapublications.org/doi/10.2105/AJPH.2024.307758)
 
@@ -35,7 +35,7 @@ title: Research
 
 <font size="2">Sandy Sum, Simon Fahrländer, Lauren S. Andersen, Richard Damania, Johan Rockström, Ram Fishman, and Tamma Carleton (Under review)</font>
 
-**Who Gains from Drinking Water Regulation? Evidence from the 2006 Arsenic Rule and Infant Health**
+[**The Valuation of Drinking Water Protection for Infant Health: Evidence from the Arsenic Rule**](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7284920)
 
 <font size="2">Sandy Sum and Shan Zhang (Under review)</font>
 
@@ -43,7 +43,7 @@ title: Research
 
 ### Selected Works in Progress
 
-**Farm Size and Climate Vulnerability** <font size="2">(with Olivier Deschênes and Bryan
+**Farm Size and Adaptation to Climate Risks** <font size="2">(with Olivier Deschênes and Bryan
 Leonard)</font>
 
 **Respiratory Health Impacts of Agricultural Water Scarcity and Redistribution** <font size="2">(with Katrina Jessoe)</font>

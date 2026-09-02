@@ -23,7 +23,7 @@ about:
 
 <!-- I am a Ph.D. candidate in Economics and Environmental Science at the University of California, Santa Barbara. -->
 
-I am a [UC President’s Postdoctoral Fellow](https://ppfp.ucop.edu/info/) in the Department of Agricultural and Resource Economics at the University of California, Davis.
+I am a [UC President’s Postdoctoral Fellow](https://ppfp.ucop.edu/info/) in the Department of Agricultural and Resource Economics at the University of California, Davis. Beginning in July 2027, I will join the department as an Assistant Professor.
 
 My research is at the intersection of agricultural and environmental economics, with a focus on the distributional impacts of water scarcity and management. My work combines novel data sources – such as remote sensing, environmental models, and farm-level census data – with tools from public economics and applied microeconomics to guide the design of more effective and feasible policies.
 <!-- My [job market paper](https://drive.google.com/file/d/1z2F7DWDszOYYzkxyrcM8THEc7Nt8AWsp/view) is the first to comprehensively evaluate the efficiency and reallocative impacts of policy counterfactuals under the [Sustainable Groundwater Management Act](https://water.ca.gov/programs/groundwater-management/sgma-groundwater-management), using restricted-access farm-level data. -->
@@ -33,12 +33,12 @@ Prior to my doctoral studies, I was a pre-doctoral fellow at the Global Policy L
 
 Email: [sandysum\@ucdavis.edu](mailto:sandysum@ucdavis.edu)
 
-***
+<!-- *** -->
 
-::: {#photo-block style="margin-top: 20px;"}
-<font size="2">*In my free time, you can probably find me climbing!*<font size="2">
+<!-- ::: {#photo-block style="margin-top: 20px;"} -->
+<!-- <font size="2">*In my free time, you can probably find me climbing!*<font size="2"> -->
 
-![](img/IMG_0925_Original.jpeg){fig-align="left" width="58%"
-style="margin-right: 15px; margin-top: 10px;"}
-:::
+<!-- ![](img/IMG_0925_Original.jpeg){fig-align="left" width="58%" -->
+<!-- style="margin-right: 15px; margin-top: 10px;"} -->
+<!-- ::: -->
 :::
