@@ -6,21 +6,21 @@ title: Research
 
 [**Parameter recovery with remotely sensed variables**](https://www.nber.org/papers/w30861)
 
-<font size="2">Jonathan Proctor^R^*,* Tamma Carleton^R^, and Sandy Sum^R^, conditionally accepted at *Journal of the Association of Environmental and Resource Economists*, author order randomized (2026)</font>
+<font size="2" class="entry-meta">Jonathan Proctor^R^*,* Tamma Carleton^R^, and Sandy Sum^R^, conditionally accepted at *Journal of the Association of Environmental and Resource Economists*, author order randomized (2026)</font>
 
 [**Impact of Droughts on Served Drinking Water Disparities in California, 2007-2020**](https://ajph.aphapublications.org/doi/10.2105/AJPH.2024.307758)
 
-<font size="2"> Sandy Sum, *American Journal of Public Health*
+<font size="2" class="entry-meta"> Sandy Sum, *American Journal of Public Health*
 (September 2024) </font>
 
 [**Well setbacks limit California’s oil supply with larger health benefits and employment losses than excise and carbon taxes**](https://www.nature.com/articles/s41560-023-01273-0)
 
-<font size="2"> Policy Brief, *Nature Energy*, with
+<font size="2" class="entry-meta"> Policy Brief, *Nature Energy*, with
 [emLab](https://emlab.ucsb.edu/) (June 2023) </font>
 
 [**Equitable low-carbon transition pathways for California’s oil extraction**](https://www.nature.com/articles/s41560-023-01259-y)
 
-<font size="2"> *Nature Energy*, with [emLab](https://emlab.ucsb.edu/)
+<font size="2" class="entry-meta"> *Nature Energy*, with [emLab](https://emlab.ucsb.edu/)
 (May 2023) </font>
 
 ### Working papers
@@ -29,40 +29,40 @@ title: Research
 [**Trading Water and Work: Labor and Production Shifts under Agricultural Groundwater Markets**](https://drive.google.com/file/d/1z2F7DWDszOYYzkxyrcM8THEc7Nt8AWsp/view)
 <!-- **Reallocative Impacts of Environmental Markets**^+^ -->
 
-<font size="2">Sandy Sum (In prep)</font>
+<font size="2" class="entry-meta">Sandy Sum (In prep)</font>
 
 **The Unequal Economic Risks of Global Terrestrial Moisture Recycling** 
 
-<font size="2">Sandy Sum, Simon Fahrländer, Lauren S. Andersen, Richard Damania, Johan Rockström, Ram Fishman, and Tamma Carleton (Under review)</font>
+<font size="2" class="entry-meta">Sandy Sum, Simon Fahrländer, Lauren S. Andersen, Richard Damania, Johan Rockström, Ram Fishman, and Tamma Carleton (Under review)</font>
 
 [**The Valuation of Drinking Water Protection for Infant Health: Evidence from the Arsenic Rule**](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7284920)
 
-<font size="2">Sandy Sum and Shan Zhang (Under review)</font>
+<font size="2" class="entry-meta">Sandy Sum and Shan Zhang (Under review)</font>
 
-<!-- <font size="2"> ^+^ previously circulated as *Trading Water and Work: Labor and Production Shifts under California's Groundwater Markets* </font> -->
+<!-- <font size="2" class="entry-meta"> ^+^ previously circulated as *Trading Water and Work: Labor and Production Shifts under California's Groundwater Markets* </font> -->
 
 ### Selected Works in Progress
 
-**Farm Size and Adaptation to Climate Risks** <font size="2">(with Olivier Deschênes and Bryan
+**Farm Size and Adaptation to Climate Risks** <font size="2" class="entry-meta">(with Olivier Deschênes and Bryan
 Leonard)</font>
 
-**Respiratory Health Impacts of Agricultural Water Scarcity and Redistribution** <font size="2">(with Katrina Jessoe)</font>
+**Respiratory Health Impacts of Agricultural Water Scarcity and Redistribution** <font size="2" class="entry-meta">(with Katrina Jessoe)</font>
 
 <!-- **Tracking Agricultural Return Flows: Implications for Satellite-Based -->
-<!-- Water Monitoring** <font size="2">(with Anna Boser)</font> -->
+<!-- Water Monitoring** <font size="2" class="entry-meta">(with Anna Boser)</font> -->
 
 ### Policy reports and talks
 
 [**Enhancing equity while eliminating emissions in California's supply of transportation fuels**](https://www.google.com/url?q=https%3A%2F%2Fwww.dropbox.com%2Fs%2F6w4hrztnb8r7xe7%2FCA-CN-Study-2-Final-Report-0421.pdf%3Fdl%3D1&sa=D&sntz=1&usg=AOvVaw3pv7JBOJLm767dL8jnrE4o)
 
-<font size="2"> [CalEPA report](https://emlab.ucsb.edu/projects/identifying-equitable-pathways-reach-carbon-neutrality-californias-transportation-sector) with [emLab](https://emlab.ucsb.edu/) (2021) </font>
+<font size="2" class="entry-meta"> [CalEPA report](https://emlab.ucsb.edu/projects/identifying-equitable-pathways-reach-carbon-neutrality-californias-transportation-sector) with [emLab](https://emlab.ucsb.edu/) (2021) </font>
 
 [**The Economics of Water: Valuing the Hydrological Cycle as a Global Common Good**](https://watercommission.org/publication/executive-summary-the-economics-of-water/)
 
-<font size="2">with the [Global Commission on the Economics of Water](https://watercommission.org/) (2024)</font>
+<font size="2" class="entry-meta">with the [Global Commission on the Economics of Water](https://watercommission.org/) (2024)</font>
 
 **Improving Food Distribution and Consumer Access**
 
-<font size="2">Panel at the National Conference of State Legislatures (NCSL), Agriculture & Energy Supply Task Forces, with [Sylvia Klosin](https://klosins.github.io/) (Nov. 2026)</font>
+<font size="2" class="entry-meta">Panel at the National Conference of State Legislatures (NCSL), Agriculture & Energy Supply Task Forces, with [Sylvia Klosin](https://klosins.github.io/) (Nov. 2026)</font>
 
-<font size="2">Slides: [Sandy Sum, *Food Access Policy Levers*](Food_Access_Policy_Levers_Sandy_Sum.pdf) &nbsp;|&nbsp; [Sylvia Klosin, *Making Food Access Policy Work*](Making_Food_Access_Policy_Work_Sylvia_Klosin.pdf)</font>
+<font size="2" class="entry-meta">Slides: [Sandy Sum, *Food Access Policy Levers*](Food_Access_Policy_Levers_Sandy_Sum.pdf) &nbsp;|&nbsp; [Sylvia Klosin, *Making Food Access Policy Work*](Making_Food_Access_Policy_Work_Sylvia_Klosin.pdf)</font>

@@ -68,6 +68,11 @@ $btn-code-copy-color-active: $orange !default;
     text-indent: 32px;
 }
 
+.entry-meta {
+    display: block;
+    margin-left: 1.5em;
+}
+
 .nav-footer {
     align-items: flex-start;  // Align all flex items to the top
     flex-wrap: wrap;
