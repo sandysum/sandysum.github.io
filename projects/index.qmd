@@ -4,9 +4,9 @@ title: Research
 
 ### Publications
 
-[**Parameter recovery with remotely sensed variables**](https://www.nber.org/papers/w30861)
+[**Parameter recovery with remotely sensed variables**](https://www.journals.uchicago.edu/doi/abs/10.1086/742595)
 
-<font size="2" class="entry-meta">Jonathan Proctor^R^*,* Tamma Carleton^R^, and Sandy Sum^R^, conditionally accepted at *Journal of the Association of Environmental and Resource Economists*, author order randomized (2026)</font>
+<font size="2" class="entry-meta">Jonathan Proctor ® Tamma Carleton ® Sandy Sum, *Journal of the Association of Environmental and Resource Economists*, author order randomized (December 2026)</font>
 
 [**Impact of Droughts on Served Drinking Water Disparities in California, 2007-2020**](https://ajph.aphapublications.org/doi/10.2105/AJPH.2024.307758)
 
